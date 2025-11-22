@@ -1,7 +1,6 @@
 package com.example.demo.util;
 
 import java.security.SecureRandom;
-import java.util.Objects;
 
 /**
  * Utility for generating random alphanumeric strings.
